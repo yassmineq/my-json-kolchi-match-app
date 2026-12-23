@@ -1,0 +1,183 @@
+{
+  "streams": {
+    "default": "",
+    "english-premier-league": "",
+    "moroccan-botola-pro": ""
+  },
+  "matches": [
+    {
+      "home": "نهضة بركان",
+      "away": "وداد تمارة",
+      "league": "البطولة المغربية",
+      "channel": "Arryadia",
+      "kickoff": "2026-12-23 20:11",
+      "homeLogo": "https://api.vector.ma/vectors/thumbnail/aef136d0-8e49-4c08-a8a8-eb37cf8c206d?size=512",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/d/de/WST.new.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original",
+      "stream": "https://smarter.buzkoora.site/live/live6/b67ce98a3984a5f0fa2ac8640798f28b.1798046250.1798067850.1.c444b57c425ad6c54810fa4fa73bce964ba1c621c0b1a524d4e4e3863a778c62/v/v1080.css"
+    },
+    {
+      "home": "المغرب التطواني",
+      "away": "المغرب الفاسي",
+      "league": "البطولة المغربية",
+      "channel": "Arryadia",
+      "kickoff": "2026-12-24 18:00",
+      "homeLogo": "https://thumb.wikimedia.org/wikipedia/ar/thumb/8/89/MA_T%C3%A9touan.svg/1280px-MA_T%C3%A9touan.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "awayLogo": "",
+      "stream": ""
+    },
+    {
+      "home": "الأهلي",
+      "away": "النصر",
+      "league": "كأس السوبر السعودي",
+      "channel": "SSC",
+      "kickoff": "2026-12-24 17:00",
+      "homeLogo": "",
+      "awayLogo": "",
+      "stream": ""
+    },
+    {
+      "home": "غلطة سراي",
+      "away": "موش سبور",
+      "league": "كأس تركيا",
+      "channel": "beIN SPORTS",
+      "kickoff": "2026-12-24 17:30",
+      "homeLogo": "",
+      "awayLogo": "",
+      "stream": ""
+    }
+    {
+      "home": "غلطة سراي",
+      "away": "موش سبور",
+      "league": "كأس تركيا",
+      "channel": "beIN SPORTS",
+      "kickoff": "2026-12-24 17:30",
+      "homeLogo": "",
+      "awayLogo": "",
+      "stream": ""
+    }
+    {
+      "home": "غلطة سراي",
+      "away": "موش سبور",
+      "league": "كأس تركيا",
+      "channel": "beIN SPORTS",
+      "kickoff": "2026-12-24 17:30",
+      "homeLogo": "",
+      "awayLogo": "",
+      "stream": ""
+    }
+  ],
+  "leagues": {
+    "english-premier-league": "beIN SPORTS",
+    "english-league-championship": "beIN SPORTS",
+    "spanish-laliga": "beIN SPORTS",
+    "spanish-la-liga": "beIN SPORTS",
+    "italian-serie-a": "beIN SPORTS",
+    "german-bundesliga": "beIN SPORTS",
+    "french-ligue-1": "beIN SPORTS",
+    "uefa-champions-league": "beIN SPORTS",
+    "uefa-europa-league": "beIN SPORTS",
+    "uefa-europa-conference-league": "beIN SPORTS",
+    "turkish-super-lig": "beIN SPORTS",
+    "portuguese-liga": "beIN SPORTS",
+    "dutch-eredivisie": "beIN SPORTS",
+    "caf-champions-league": "beIN SPORTS",
+    "caf-confederation-cup": "beIN SPORTS",
+    "saudi-pro-league": "SSC",
+    "afc-champions-league": "SSC",
+    "moroccan-botola-pro": "Arryadia",
+    "egyptian-premier-league": "ON Sport"
+  },
+  "teams": {},
+  "channels": [
+    {
+      "name": "قناتي",
+      "country": "المغرب",
+      "stream": "https://smarter.buzkoora.site/live/live6/b67ce98a3984a5f0fa2ac8640798f28b.1798046250.1798067850.1.c444b57c425ad6c54810fa4fa73bce964ba1c621c0b1a524d4e4e3863a778c62/v/v1080.css",
+      "logo": ""
+    },
+    {
+      "name": "beIN SPORTS",
+      "country": "قطر",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Arryadia",
+      "country": "المغرب",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "SSC",
+      "country": "السعودية",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Abu Dhabi Sports",
+      "country": "الإمارات",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Dubai Sports",
+      "country": "الإمارات",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Al Kass",
+      "country": "قطر",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Kuwait Sports",
+      "country": "الكويت",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "ON Sport",
+      "country": "مصر",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Thmanyah",
+      "country": "السعودية",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Al Iraqia Sports",
+      "country": "العراق",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Jordan Sports",
+      "country": "الأردن",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Tunisia Sports",
+      "country": "تونس",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Algeria Sports",
+      "country": "الجزائر",
+      "stream": "",
+      "logo": ""
+    },
+    {
+      "name": "Libya Sports",
+      "country": "ليبيا",
+      "stream": "",
+      "logo": ""
+    }
+  ]
+}
